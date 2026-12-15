@@ -66,8 +66,8 @@ nav.open .mm{display:grid;gap:4px;max-width:1240px;margin:8px auto 0;padding:10p
 .badge{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;font-size:14px;font-weight:500;padding:8px 16px 8px 10px;border-radius:99px;background:var(--bg)}
 .badge b{width:10px;height:10px;border-radius:50%;background:#22c55e;animation:pulse 2s infinite}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(34,197,94,.5)}100%{box-shadow:0 0 0 10px rgba(34,197,94,0)}}
-.intro h1{font-weight:800;font-size:clamp(44px,6.4vw,88px);letter-spacing:-.04em;line-height:.98}
-.intro{container-type:inline-size}.tw{display:block;color:var(--blue);white-space:nowrap;font-size:min(1em,12cqi);height:1.08em;line-height:1.08em;overflow:visible}
+.intro h1{font-weight:800;font-size:min(clamp(40px,6.4vw,88px),11.5cqi);letter-spacing:-.04em;line-height:.98}
+.intro{container-type:inline-size}.l1{display:block;white-space:nowrap}.tw{display:block;color:var(--blue);white-space:nowrap;font-size:min(1em,12cqi);height:1.08em;line-height:1.08em;overflow:visible}
 .tw::after{content:"";display:inline-block;width:.07em;height:.82em;background:var(--blue);margin-left:.06em;vertical-align:-.06em;animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
 .intro .sub{font-size:clamp(17px,1.6vw,19px);color:var(--mute);max-width:34em;margin:0}
@@ -101,13 +101,14 @@ nav.open .mm{display:grid;gap:4px;max-width:1240px;margin:8px auto 0;padding:10p
 :root[data-theme=dark] .s2{background:#232c48}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .s2{background:#232c48}}
 @media(max-width:900px){.hc{grid-template-columns:1fr}.photo{order:-1;min-height:360px;max-height:440px;overflow:hidden;margin:12px 12px 0;border-radius:26px;background:radial-gradient(120% 90% at 50% 10%,#5b95ff,var(--blue) 50%,var(--deep))}.blob,.orbit{display:none}.photo img{max-width:360px}.strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.now{grid-column:span 2}}
 @media(max-width:420px){.float{font-size:12px;padding:8px 12px 8px 8px}.float i{width:28px;height:28px}}
 </style>
 <header class="band hero" id="top"><div class="wrap">
 <div class="hc" id="hc"><div class="glow"></div>
 <div class="intro">
 <span class="badge"><b></b>Available for full-stack roles</span>
-<h1>Hi, I'm Suresh.<br>I build<br><span class="tw" id="tw">web products</span>that work.</h1>
+<h1><span class="l1">Hi, I'm Suresh.</span>I build<br><span class="tw" id="tw">web products</span>that work.</h1>
 <p class="sub"><b>Software Engineer</b> with 2.5+ years of experience in <b>Laravel &amp; React</b>: REST APIs, payment flows and admin panels for healthcare, finance, insurance, e-commerce and media.</p>
 <div class="cta-row"><a class="btn b1 mag" href="#projects">See my projects →</a><a class="btn b2 mag" href="#contact">Contact me</a></div>
 </div>
@@ -136,36 +137,63 @@ nav.open .mm{display:grid;gap:4px;max-width:1240px;margin:8px auto 0;padding:10p
 <div class="marq" aria-hidden="true"><div id="mq"></div></div>
 
 <style>
-.pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.pj{will-change:transform;border-radius:28px;overflow:hidden;background:var(--tile);border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .35s ease-out,box-shadow .25s,opacity .7s}
-.pj:hover{transform:translateY(-6px);box-shadow:0 24px 50px rgba(11,15,28,.12)}
-.pj.wide{grid-column:span 2;flex-direction:row}
-.pj.wide .art{flex:1.15}.pj.wide .bd{flex:1;align-self:center}
-.art{position:relative;background:var(--g);padding:clamp(20px,3vw,36px) clamp(20px,3vw,36px) 0;min-height:260px;display:flex;align-items:flex-end}
-.win{width:100%;border-radius:16px 16px 0 0;background:#fff;color:#0b0f1c;box-shadow:0 -10px 40px rgba(0,0,0,.18);overflow:hidden}
-.bar{display:flex;align-items:center;gap:6px;padding:11px 14px;background:#f1f3f8;font-size:12px;color:#5b647d}
-.bar i{width:9px;height:9px;border-radius:50%;background:#d5dae6}.bar i:first-child{background:#ff6b6b}.bar i:nth-child(2){background:#ffc94a}.bar i:nth-child(3){background:#3ad07a}
-.bar span{margin-left:10px;background:#fff;border-radius:7px;padding:3px 12px;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.ui{padding:18px 20px 22px;display:grid;gap:12px}
-.ui small{font-size:12px;font-weight:600;color:var(--c)}
-.ui h4{margin:0;font-family:"Plus Jakarta Sans",Inter,system-ui,sans-serif;font-weight:800;font-size:clamp(20px,2.3vw,28px);line-height:1.1;letter-spacing:-.02em}
-.ui .ln{display:flex;gap:8px;align-items:center}.ui .ln b{height:9px;border-radius:5px;background:#e6e9f2}
-.ui .go{height:34px;border-radius:17px;background:var(--c);width:120px}
-.ui .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.ui .cards b{height:46px;border-radius:10px;background:#f1f3f8}
-.bd{padding:clamp(22px,3vw,34px);display:flex;flex-direction:column}
-.kind{display:inline-block;align-self:flex-start;font-size:13px;font-weight:600;padding:5px 12px;border-radius:99px;background:var(--bg);margin-bottom:14px}
-.pj h3{font-size:clamp(24px,2.6vw,32px);font-weight:800;margin-bottom:10px}
-.pj p{color:var(--mute);margin:0 0 18px}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:22px}
-.tags span{font-size:13px;font-weight:500;padding:5px 11px;border-radius:8px;border:1px solid var(--line)}
-.visit{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:99px;background:var(--blue);color:#fff;text-decoration:none;font-weight:600;font-size:14px;margin-top:auto}
+.show{background:var(--tile);color:var(--ink);border:1px solid var(--line);border-radius:40px;margin-inline:max(1vw,8px)}
+.show .head p{color:var(--mute)}
+.filters{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;margin-bottom:34px;scrollbar-width:none}
+.filters button{flex:none;min-height:46px;padding:0 20px;border-radius:99px;border:1.5px solid var(--line);background:var(--tile);color:var(--ink);font:600 15px Inter,sans-serif;cursor:pointer;transition:.2s}
+.filters button:hover{border-color:var(--blue)}
+.filters button[aria-pressed=true]{background:var(--blue);color:#fff;border-color:var(--blue)}
+.filters button b{font-weight:600;opacity:.55;margin-left:6px}
+.filters button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.list{display:grid;gap:26px}
+.sc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);border-radius:32px;overflow:hidden;background:var(--bg);border:1px solid var(--line);transition:opacity .35s,transform .35s}
+.sc.alt .stage{order:2}
+.sc.hide{display:none}
+.stage{position:relative;min-height:400px;background:var(--g);overflow:hidden;display:flex;align-items:center;justify-content:center;padding:44px 28px}
+.stage::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20% 15%,rgba(255,255,255,.28),transparent 45%),radial-gradient(circle at 85% 90%,rgba(0,0,0,.25),transparent 50%)}
+.stage .big{position:absolute;left:4%;bottom:-6%;font:800 clamp(90px,13vw,170px)/.8 "Plus Jakarta Sans",Inter,sans-serif;color:rgba(255,255,255,.13);letter-spacing:-.05em;white-space:nowrap;pointer-events:none}
+.dev{position:relative;width:min(100%,500px);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.sc:hover .dev{transform:translateY(-8px) scale(1.02)}
+.lap{background:#1d2333;border-radius:14px 14px 4px 4px;padding:9px 9px 0;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.scr{background:#fff;color:#0b0f1c;border-radius:6px 6px 0 0;aspect-ratio:16/10;overflow:hidden;display:flex;flex-direction:column;font-size:10px}
+.base{height:12px;margin:0 -7%;background:linear-gradient(#cfd5e2,#9aa3b8);border-radius:0 0 14px 14px}
+.base::before{content:"";display:block;width:16%;height:5px;margin:0 auto;background:#8a93a8;border-radius:0 0 6px 6px}
+.ph2{position:absolute;right:-4%;bottom:-8%;width:27%;aspect-ratio:9/19;background:#1d2333;border-radius:20px;padding:5px;box-shadow:0 24px 50px rgba(0,0,0,.4);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.sc:hover .ph2{transform:translateY(-12px) rotate(-3deg)}
+.ph2 .scr{aspect-ratio:auto;height:100%;border-radius:15px;padding:12px 7px 7px;gap:5px}
+.top{display:flex;align-items:center;gap:5px;padding:6px 8px;border-bottom:1px solid #eef0f5;font-weight:700;font-size:9px}
+.top i{width:9px;height:9px;border-radius:3px;background:var(--c)}
+.top em{margin-left:auto;width:28%;height:6px;border-radius:3px;background:#eef0f5}
+.ui2{flex:1;padding:7px;display:grid;gap:5px;align-content:start}
+.r{display:flex;gap:5px;align-items:center}
+.bx{border-radius:5px;background:#f1f3f8}
+.ac{background:var(--c)!important;color:#fff}
+.t{height:5px;border-radius:3px;background:#dfe3ec}
+.st{color:#f5a524;font-size:8px;letter-spacing:-1px}
+.wave{display:flex;align-items:center;gap:2px;height:30px}.wave b{flex:1;background:var(--c);border-radius:2px;opacity:.8}
+.info{padding:clamp(24px,3.4vw,44px);display:flex;flex-direction:column;justify-content:center}
+.cat{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.cat span{font-size:13px;font-weight:600;padding:5px 12px;border-radius:99px;background:var(--tile);color:var(--mute);border:1px solid var(--line)}
+.cat span:first-child{background:var(--c);color:#fff}
+.info h3{font-size:clamp(28px,3.2vw,40px);font-weight:800;margin-bottom:8px}
+.info .hl{font-size:18px;color:var(--ink);margin:0 0 10px;font-weight:500}
+.info p{color:var(--mute);margin:0 0 18px}
+.feat{list-style:none;margin:0 0 20px;padding:0;display:grid;gap:9px}
+.feat li{display:flex;gap:10px;align-items:flex-start;color:var(--ink)}
+.feat li::before{content:"✓";flex:none;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:800;background:var(--c);color:#fff;margin-top:1px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:24px}
+.tags span{font-size:13px;font-weight:500;padding:5px 11px;border-radius:8px;border:1px solid var(--line);color:var(--mute);background:var(--tile)}
+.acts{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.visit{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:99px;background:var(--blue);color:#fff;text-decoration:none;font-weight:700;font-size:15px;transition:background .2s;box-shadow:0 10px 24px rgba(31,107,255,.28)}
 .visit:hover{background:var(--deep)}
-.priv{margin-top:auto;font-size:14px;color:var(--mute);display:inline-flex;align-items:center;gap:8px;min-height:46px}
-@media(max-width:820px){.pgrid{grid-template-columns:1fr}.pj.wide{grid-column:auto;flex-direction:column}}
+.priv{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 18px;border-radius:99px;border:1.5px dashed var(--line);color:var(--mute);font-size:14px;font-weight:500}
+.dom{font-size:14px;color:var(--mute)}
+@media(max-width:900px){.sc{grid-template-columns:1fr}.sc.alt .stage{order:0}.stage{min-height:300px;padding:34px 22px 40px}}
 </style>
-<section class="band" id="projects"><div class="wrap">
-<div class="head rv"><h2>Featured projects</h2><p>Real products used by real customers. Open the live sites to see them in action.</p></div>
-<div class="pgrid" id="pjs"></div>
+<section class="band show" id="projects"><div class="wrap">
+<div class="head rv"><h2>Featured projects</h2><p>Live products used by real customers. Filter by industry and open the sites to see them in action.</p></div>
+<div class="filters" id="flt" role="group" aria-label="Filter projects"></div>
+<div class="list" id="pjs"></div>
 </div></section>
 
 <style>
@@ -278,16 +306,28 @@ const words=["Laravel","React","REST APIs","Payment gateways","MySQL","Admin pan
 $('mq').innerHTML=[...words,...words].map(w=>`<span>${w}</span>`).join('');
 
 const pjs=[
-{n:"MakeMyITR",k:"CA practice management",u:"https://makemyitr.com/",g:"linear-gradient(135deg,#1f6bff,#0b2a8a)",c:"#1f6bff",h:"Run your CA practice from one dashboard",wide:1,p:"Practice management website and admin panel where a Chartered Accountant manages employees, clients and daily project work from one central dashboard.",s:["Laravel","React","MySQL"]},
-{n:"Infraterio",k:"E-commerce website",u:"https://www.infraterio.com/",g:"linear-gradient(135deg,#ffd23f,#ff9f1c)",c:"#ff8a00",h:"Shop smart, pay in easy EMIs",p:"Advanced product search, recently viewed tracking, EMI payment options, secure checkout, and push notifications for order updates and offers.",s:["Laravel","React","MySQL","REST API"]},
-{n:"Ourlabz",k:"Healthcare booking",u:"https://ourlabz.com/",g:"linear-gradient(135deg,#34d399,#0f9f7a)",c:"#0f9f7a",h:"Lab tests, booked from home",p:"Users book lab tests and doctor appointments, receive reports online, and schedule home sample collection by a phlebotomist.",s:["Laravel","MySQL"]},
-{n:"Healthynxt",k:"Hospital & lab directory",u:"https://healthynxt.com/",g:"linear-gradient(135deg,#60a5fa,#6366f1)",c:"#4f46e5",h:"Find the right hospital nearby",p:"Hospitals and pathology labs register their services. Users search by disease to compare nearby hospitals by rating, treatments and available tests.",s:["Laravel","MySQL"]},
-{n:"MTG – Maurice Trapp Group",k:"Insurance · Auckland, NZ",u:"https://mauricetrapp.co.nz/",g:"linear-gradient(135deg,#0b0f1c,#2b3a67)",c:"#0b2a8a",h:"Insurance cover for every family",p:"Web application for an insurance agency in Auckland, New Zealand, managing personalised insurance and financial services for individuals and families.",s:["CodeIgniter 3","MySQL","jQuery"]},
-{n:"Manifest",k:"AI audio streaming",g:"linear-gradient(135deg,#a78bfa,#ec4899)",c:"#db2777",h:"Stories you can listen to, in any language",wide:1,p:"Back end and admin dashboard with ElevenLabs AI audio generation, Google Translate for multilingual content, Firebase notifications, social login and user engagement surveys.",s:["Laravel","Firebase","ElevenLabs API","Google Translate API"]},
-{n:"Phoolkaree",k:"Flowers & event décor",g:"linear-gradient(135deg,#fb7185,#f97316)",c:"#e11d48",h:"Fresh flowers & decoration for every event",p:"Online flower ordering plus floral decoration booking for functions and events, with an admin panel for products, orders, bookings and invoices.",s:["Laravel","MySQL","jQuery"]}
+{n:"MakeMyITR",cat:"Finance",k:"CA practice management",u:"https://makemyitr.com/",g:"linear-gradient(135deg,#3b82ff,#0b2a8a)",c:"#1f6bff",ui:"dash",hl:"One dashboard to run a CA practice.",p:"A practice management website and admin panel built for Chartered Accountants.",f:["Employee and client management in one place","Daily project and task tracking","Central dashboard for the whole practice"],s:["Laravel","React","MySQL"]},
+{n:"Infraterio",cat:"E-commerce",k:"E-commerce website",u:"https://www.infraterio.com/",g:"linear-gradient(135deg,#ffd23f,#ff8a00)",c:"#ff8a00",ui:"shop",hl:"Shopping with smart search and easy EMIs.",p:"Full-stack e-commerce platform I'm building now at Infraterio.",f:["Advanced product search and recently viewed items","EMI options with secure payment gateway checkout","Push notifications for orders and offers"],s:["Laravel","React","MySQL","REST API"]},
+{n:"Ourlabz",cat:"Healthcare",k:"Lab test & doctor booking",u:"https://ourlabz.com/",g:"linear-gradient(135deg,#34d399,#0f8f6e)",c:"#0f9f7a",ui:"book",hl:"Book a lab test without leaving home.",p:"A health services platform for patients, labs and doctors.",f:["Lab test and doctor appointment booking","Home sample collection by a phlebotomist","Test reports available online"],s:["Laravel","MySQL"]},
+{n:"Healthynxt",cat:"Healthcare",k:"Hospital & lab directory",u:"https://healthynxt.com/",g:"linear-gradient(135deg,#60a5fa,#4f46e5)",c:"#4f46e5",ui:"dir",hl:"Find the right hospital for your illness.",p:"A directory where many hospitals and pathology labs list their services.",f:["Hospitals and labs register their services","Search by disease to find nearby care","Compare ratings, treatments and available tests"],s:["Laravel","MySQL"]},
+{n:"Manifest",cat:"Media",k:"AI audio streaming",g:"linear-gradient(135deg,#a78bfa,#db2777)",c:"#db2777",ui:"audio",hl:"Stories you can listen to, in any language.",p:"Back end and admin dashboard for an audio streaming platform.",f:["AI audio generation with ElevenLabs","Multilingual content with Google Translate","Firebase notifications, social login and surveys"],s:["Laravel","Firebase","ElevenLabs API","Google Translate API"]},
+{n:"Phoolkaree",cat:"E-commerce",k:"Flowers & event décor",g:"linear-gradient(135deg,#fb7185,#f97316)",c:"#e11d48",ui:"shop",hl:"Fresh flowers and decoration for every event.",p:"An online flower store with decoration booking for functions and events.",f:["Online flower ordering","Event and function decoration booking","Admin panel for products, orders, bookings and invoices"],s:["Laravel","MySQL","jQuery"]},
+{n:"MTG",full:"Maurice Trapp Group",cat:"Finance",k:"Insurance · Auckland, NZ",u:"https://mauricetrapp.co.nz/",g:"linear-gradient(135deg,#334155,#0b0f1c)",c:"#0b2a8a",ui:"ins",hl:"Insurance cover for New Zealand families.",p:"Web application for an insurance agency in Auckland, New Zealand.",f:["Personalised insurance for individuals and families","Financial services management","Built with CodeIgniter 3"],s:["CodeIgniter 3","MySQL","jQuery"]}
 ];
+const T=w=>`<b class="t" style="width:${w}%"></b>`;
+const UI={
+dash:()=>`<div class="r" style="align-items:stretch;flex:1"><div class="bx" style="width:22%;padding:6px;display:grid;gap:5px;align-content:start">${T(80)}${T(60)}${T(70)}${T(50)}</div><div style="flex:1;display:grid;gap:5px"><div class="r">${['Clients','Staff','Tasks'].map((x,i)=>`<div class="bx${i?'':' ac'}" style="flex:1;padding:6px;font-weight:700">${x}<br><span style="font-size:13px">${[128,14,36][i]}</span></div>`).join('')}</div>${[1,2,3,4].map(()=>`<div class="r bx" style="padding:5px">${T(30)}${T(20)}<b class="t" style="width:14%;background:var(--c);opacity:.5"></b></div>`).join('')}</div></div>`,
+shop:()=>`<div class="r bx" style="padding:5px">Search products… ${T(30)}</div><div class="r" style="gap:5px">${[1,2,3].map(i=>`<div class="bx" style="flex:1;padding:5px;display:grid;gap:4px"><div style="aspect-ratio:1.2;border-radius:4px;background:var(--c);opacity:${.25+i*.2}"></div>${T(80)}<div class="r" style="justify-content:space-between"><b style="font-size:9px">₹${[499,1299,899][i-1]}</b>${i==2?'<span class="ac" style="font-size:7px;padding:1px 4px;border-radius:3px">EMI</span>':''}</div></div>`).join('')}</div>`,
+book:()=>`<div style="font-weight:800;font-size:12px">Book a test</div>${['CBC','Thyroid profile','Vitamin D'].map((x,i)=>`<div class="r bx" style="padding:5px 6px"><span style="width:9px;height:9px;border-radius:3px;${i<2?'background:var(--c)':'border:1px solid #c5ccda'}"></span>${x}<b style="margin-left:auto">₹${[299,599,899][i]}</b></div>`).join('')}<div class="r">${['9 AM','11 AM','2 PM'].map((x,i)=>`<span class="bx${i==1?' ac':''}" style="padding:3px 7px">${x}</span>`).join('')}<span style="margin-left:auto">Home collection</span></div>`,
+dir:()=>`<div class="r bx" style="padding:5px">Search disease… <b class="ac" style="margin-left:auto;padding:2px 7px;border-radius:4px">Find</b></div>${['City Care Hospital','Sunrise Multispeciality','Lifeline Path Lab'].map((x,i)=>`<div class="r bx" style="padding:5px 6px"><span class="ac" style="width:16px;height:16px;border-radius:5px;opacity:.8"></span><div style="flex:1"><b>${x}</b><div class="st">★★★★${i==1?'★':'☆'}</div></div><span>${[2.1,3.4,1.2][i]} km</span></div>`).join('')}`,
+audio:()=>`<div class="r"><div class="ac" style="width:46px;height:46px;border-radius:8px"></div><div style="flex:1;display:grid;gap:4px"><b style="font-size:11px">Story of the day</b><span>Hindi · English · 12 min</span></div></div><div class="wave">${[40,70,55,90,35,65,80,45,95,60,30,75,50,85,40,65,55,30,70,45].map(h=>`<b style="height:${h}%"></b>`).join('')}</div><div class="r" style="justify-content:center;gap:10px"><span>‹‹</span><span class="ac" style="width:22px;height:22px;border-radius:50%;display:grid;place-items:center">▶</span><span>››</span></div>`,
+ins:()=>`<div style="font-weight:800;font-size:12px">Cover for every family</div>${T(60)}<div class="r">${['Life','Health','Home'].map((x,i)=>`<div class="bx${i==1?' ac':''}" style="flex:1;padding:7px;display:grid;gap:4px;font-weight:700">${x}<b class="t" style="width:70%;${i==1?'background:rgba(255,255,255,.5)':''}"></b></div>`).join('')}</div><div class="r"><span class="ac" style="padding:4px 9px;border-radius:4px">Get a quote</span></div>`};
+const PH={dash:`<b>Today</b><div class="bx ac" style="padding:6px">36 tasks</div>${T(80)}${T(60)}${T(70)}`,shop:`<div style="aspect-ratio:1;border-radius:6px;background:var(--c);opacity:.5"></div>${T(80)}${T(50)}<div class="ac" style="padding:5px;border-radius:5px;text-align:center">Pay in EMI</div>`,book:`<b>Home visit</b><div class="bx" style="padding:5px">Sample pickup 11 AM</div>${T(70)}<div class="ac" style="padding:5px;border-radius:5px;text-align:center">Confirm</div>`,dir:`<b>Nearby</b>${[1,2,3].map(()=>`<div class="bx" style="padding:5px"><div class="st">★★★★☆</div>${T(70)}</div>`).join('')}`,audio:`<div class="ac" style="aspect-ratio:1;border-radius:6px"></div><b>Now playing</b><div class="wave" style="height:16px">${[50,80,40,90,60,70].map(h=>`<b style="height:${h}%"></b>`).join('')}</div>`,ins:`<b>Your plans</b><div class="bx ac" style="padding:6px">Health cover</div>${T(70)}${T(50)}`};
 const dom=u=>u.replace(/^https?:\/\/(www\.)?/,'').replace(/\/$/,'');
-$('pjs').innerHTML=pjs.map(x=>`<article class="pj rv${x.wide?' wide':''}"><div class="art" style="--g:${x.g}"><div class="win" style="--c:${x.c}"><div class="bar"><i></i><i></i><i></i><span>${x.u?dom(x.u):x.n.toLowerCase()+'.app'}</span></div><div class="ui"><small>${x.n}</small><h4>${x.h}</h4><div class="ln"><b style="width:46%"></b><b style="width:22%"></b></div><div class="cards"><b></b><b></b><b></b></div><div class="go"></div></div></div></div><div class="bd"><span class="kind">${x.k}</span><h3>${x.n}</h3><p>${x.p}</p><div class="tags">${x.s.map(t=>`<span>${t}</span>`).join('')}</div>${x.u?`<a class="visit" href="${x.u}" target="_blank" rel="noopener">Visit live site ↗</a>`:'<span class="priv">Client project · private</span>'}</div></article>`).join('');
+const cats=["All",...new Set(pjs.map(p=>p.cat))];
+$('flt').innerHTML=cats.map((c,i)=>`<button type="button" data-c="${c}" aria-pressed="${!i}">${c}<b>${c==='All'?pjs.length:pjs.filter(p=>p.cat===c).length}</b></button>`).join('');
+$('pjs').innerHTML=pjs.map((x,i)=>`<article class="sc rv${i%2?' alt':''}" data-c="${x.cat}" style="--g:${x.g};--c:${x.c}"><div class="stage"><span class="big" aria-hidden="true">${x.n}</span><div class="dev" aria-hidden="true"><div class="lap"><div class="scr"><div class="top"><i></i>${x.full||x.n}<em></em></div><div class="ui2">${UI[x.ui]()}</div></div></div><div class="base"></div><div class="ph2"><div class="scr">${PH[x.ui]}</div></div></div></div><div class="info"><div class="cat"><span>${x.cat}</span><span>${x.k}</span></div><h3>${x.full?x.n+' – '+x.full:x.n}</h3><p class="hl">${x.hl}</p><p>${x.p}</p><ul class="feat">${x.f.map(t=>`<li>${t}</li>`).join('')}</ul><div class="tags">${x.s.map(t=>`<span>${t}</span>`).join('')}</div><div class="acts">${x.u?`<a class="visit" href="${x.u}" target="_blank" rel="noopener">Visit live site ↗</a><span class="dom">${dom(x.u)}</span>`:'<span class="priv">Client project · private</span>'}</div></div></article>`).join('');
+$('flt').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const c=b.dataset.c;$('flt').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));let k=0;document.querySelectorAll('.sc').forEach(el=>{const on=c==='All'||el.dataset.c===c;el.classList.toggle('hide',!on);if(on){el.classList.toggle('alt',k%2===1);k++;el.classList.add('in')}})});
 
 const jobs=[
 {t:"Software Engineer",c:"Infraterio Pvt. Ltd.",i:"In",bg:"#1f6bff",fg:"#fff",d:"Jan 2026 – Present · Lucknow",now:1,b:["Develop and maintain the company's e-commerce platform with a Laravel back end and React front end.","Implemented advanced search, recent-activity tracking, EMI payments, secure payment gateway integration and push notifications.","Build REST APIs for core platform features and third-party integrations.","Optimize database queries and back-end logic to improve performance and scalability."]},
@@ -332,7 +372,7 @@ if(!still&&matchMedia('(pointer:fine)').matches){
 hc.addEventListener('pointermove',e=>{const r=hc.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;hc.style.setProperty('--mx',(x+.5)*100+'%');hc.style.setProperty('--my',(y+.5)*100+'%');me.style.transform=`translate(${x*-14}px,${y*-10}px)`;fl.forEach(f=>{const d=+f.dataset.d;f.style.translate=`${x*d}px ${y*d}px`})});
 hc.addEventListener('pointerleave',()=>{me.style.transform='';fl.forEach(f=>f.style.translate='')});
 // tilt cards
-document.querySelectorAll('.pj').forEach(c=>{c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(1000px) rotateX(${y*-5}deg) rotateY(${x*6}deg) translateY(-6px)`});c.addEventListener('pointerleave',()=>c.style.transform='')});
+document.querySelectorAll('.none').forEach(c=>{c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(1000px) rotateX(${y*-5}deg) rotateY(${x*6}deg) translateY(-6px)`});c.addEventListener('pointerleave',()=>c.style.transform='')});
 // magnetic buttons
 document.querySelectorAll('.mag,.mail,.visit').forEach(b=>{b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.18}px,${(e.clientY-r.top-r.height/2)*.25}px)`});b.addEventListener('pointerleave',()=>b.style.transform='')});
 }
