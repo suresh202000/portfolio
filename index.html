@@ -67,7 +67,7 @@ nav.open .mm{display:grid;gap:4px;max-width:1240px;margin:8px auto 0;padding:10p
 .badge b{width:10px;height:10px;border-radius:50%;background:#22c55e;animation:pulse 2s infinite}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(34,197,94,.5)}100%{box-shadow:0 0 0 10px rgba(34,197,94,0)}}
 .intro h1{font-weight:800;font-size:clamp(44px,6.4vw,88px);letter-spacing:-.04em;line-height:.98}
-.tw{color:var(--blue);white-space:nowrap}
+.intro{container-type:inline-size}.tw{display:block;color:var(--blue);white-space:nowrap;font-size:min(1em,12cqi);height:1.08em;line-height:1.08em;overflow:visible}
 .tw::after{content:"";display:inline-block;width:.07em;height:.82em;background:var(--blue);margin-left:.06em;vertical-align:-.06em;animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
 .intro .sub{font-size:clamp(17px,1.6vw,19px);color:var(--mute);max-width:34em;margin:0}
@@ -107,7 +107,7 @@ nav.open .mm{display:grid;gap:4px;max-width:1240px;margin:8px auto 0;padding:10p
 <div class="hc" id="hc"><div class="glow"></div>
 <div class="intro">
 <span class="badge"><b></b>Available for full-stack roles</span>
-<h1>Hi, I'm Suresh.<br>I build <span class="tw" id="tw">web products</span><br>that work.</h1>
+<h1>Hi, I'm Suresh.<br>I build<br><span class="tw" id="tw">web products</span>that work.</h1>
 <p class="sub"><b>Software Engineer</b> with 2.5+ years of experience in <b>Laravel &amp; React</b>: REST APIs, payment flows and admin panels for healthcare, finance, insurance, e-commerce and media.</p>
 <div class="cta-row"><a class="btn b1 mag" href="#projects">See my projects →</a><a class="btn b2 mag" href="#contact">Contact me</a></div>
 </div>
@@ -314,7 +314,7 @@ $('edu').innerHTML=[
 ].map(([a,b,c])=>`<div class="rv"><small>${a}</small><strong>${b}</strong><span>${c}</span></div>`).join('');
 
 // typing words
-const tw=$('tw'),list=["web products","REST APIs","payment flows","admin panels","e-commerce apps"];
+const tw=$('tw'),list=["web products","REST APIs","payment flows","admin panels","e-commerce"];
 const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 if(!still){let wi=0,ci=list[0].length,del=true;const tick=()=>{const w=list[wi];if(del){ci--;if(ci<=0){del=false;wi=(wi+1)%list.length}}else{ci++;}tw.textContent=list[wi].slice(0,ci)||'​';let t=del?45:85;if(!del&&ci===list[wi].length){del=true;t=1800}setTimeout(tick,t)};setTimeout(tick,2200)}
 // count up
